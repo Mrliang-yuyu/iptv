@@ -1,58 +1,64 @@
 {
-  "updatedAt": "2026-11-29T16:20:11.566585+08:00",
-  "equity": 14.4837,
-  "available": 1.1304,
-  "frozen": 13.3533,
-  "todayPnl": 0.0,
+  "updatedAt": "2026-11-29T16:25:11.794967+08:00",
+  "equity": 15.0436,
+  "available": 15.0436,
+  "frozen": 0.0,
+  "todayPnl": 0.7589,
   "todayCount": 0,
   "dailyStop": -1.0,
   "coins": [
     {
       "coin": "ETH",
-      "price": 1645.01,
-      "pct_b": 0.374,
-      "day_low": 1636.87,
-      "rebound_pct": 0.5,
+      "price": 1626.12,
+      "pct_b": -0.958,
+      "day_low": 1609.0,
+      "rebound_pct": 1.06,
       "trend_4h": "short",
       "trend_15m": "short",
       "trend_5m": "short",
       "signal": null,
-      "position": {
-        "direction": "short",
-        "entry": 1646.54,
-        "size": 0.13,
-        "sl": 1663.12,
-        "tp": 1613.72,
-        "upl": 0.02
-      },
+      "position": null,
       "count": 10,
-      "wins": 6,
+      "wins": 7,
       "losses": 3
     },
     {
       "coin": "BTC",
-      "price": 59279.3,
-      "pct_b": 0.232,
-      "day_low": 59102.7,
-      "rebound_pct": 0.3,
+      "price": 58798.8,
+      "pct_b": -0.94,
+      "day_low": 58350.6,
+      "rebound_pct": 0.77,
       "trend_4h": "short",
       "trend_15m": "short",
       "trend_5m": "short",
       "signal": null,
-      "position": {
-        "direction": "short",
-        "entry": 59937.1,
-        "size": 0.03,
-        "sl": 60527.6,
-        "tp": 58729.7,
-        "upl": 0.1973
-      },
+      "position": null,
       "count": 8,
-      "wins": 4,
+      "wins": 5,
       "losses": 3
     }
   ],
   "closed": [
+    {
+      "coin": "BTC",
+      "direction": "short",
+      "entry": 59937.1,
+      "exit": 58700.0,
+      "reason": "take_profit",
+      "netPnl": 0.3533,
+      "openedAt": "2026-11-28T03:29:10.817027+08:00",
+      "closedAt": "2026-11-29T16:23:54.814687+08:00"
+    },
+    {
+      "coin": "ETH",
+      "direction": "short",
+      "entry": 1646.54,
+      "exit": 1613.71,
+      "reason": "take_profit",
+      "netPnl": 0.4056,
+      "openedAt": "2026-11-28T22:54:09.910590+08:00",
+      "closedAt": "2026-11-29T16:23:52.952292+08:00"
+    },
     {
       "coin": "ETH",
       "direction": "short",
@@ -132,26 +138,6 @@
       "netPnl": -0.195,
       "openedAt": "2026-11-21T05:24:08.139656+08:00",
       "closedAt": "2026-11-21T05:44:04.797017+08:00"
-    },
-    {
-      "coin": "BTC",
-      "direction": "short",
-      "entry": 62261.4,
-      "exit": 61016.1,
-      "reason": "take_profit",
-      "netPnl": 0.2367,
-      "openedAt": "2026-11-20T06:39:19.017135+08:00",
-      "closedAt": "2026-11-20T23:13:56.834798+08:00"
-    },
-    {
-      "coin": "ETH",
-      "direction": "short",
-      "entry": 1748.75,
-      "exit": 1714.24,
-      "reason": "take_profit",
-      "netPnl": 0.295,
-      "openedAt": "2026-11-20T19:18:55.107373+08:00",
-      "closedAt": "2026-11-20T23:13:54.312516+08:00"
     }
   ]
 }
