@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T01:58:00.239225+08:00",
-  "equity": 14.7321,
+  "updatedAt": "2026-11-30T02:02:12.251331+08:00",
+  "equity": 14.7329,
   "available": 7.6232,
-  "frozen": 7.1088,
+  "frozen": 7.1096,
   "todayPnl": 0.0,
   "todayCount": 1,
   "dailyStop": -1.0,
   "coins": [
     {
       "coin": "ETH",
-      "price": 1656.18,
-      "pct_b": 0.533,
+      "price": 1656.0,
+      "pct_b": 0.49,
       "day_low": 1651.08,
-      "rebound_pct": 0.31,
+      "rebound_pct": 0.3,
       "trend_4h": "short",
-      "trend_15m": "long",
+      "trend_15m": "short",
       "trend_5m": "long",
       "signal": null,
       "position": {
@@ -31,8 +31,8 @@
     },
     {
       "coin": "BTC",
-      "price": 60005.0,
-      "pct_b": 0.679,
+      "price": 60002.1,
+      "pct_b": 0.664,
       "day_low": 59781.8,
       "rebound_pct": 0.37,
       "trend_4h": null,
