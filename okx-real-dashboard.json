@@ -1,40 +1,33 @@
 {
-  "updatedAt": "2026-11-29T21:20:13.356477+08:00",
-  "equity": 14.9338,
-  "available": 7.4336,
-  "frozen": 7.5002,
-  "todayPnl": 0.7589,
+  "updatedAt": "2026-11-29T21:25:14.051282+08:00",
+  "equity": 14.7936,
+  "available": 14.7936,
+  "frozen": 0.0,
+  "todayPnl": 0.5089,
   "todayCount": 1,
   "dailyStop": -1.0,
   "coins": [
     {
       "coin": "ETH",
-      "price": 1635.42,
-      "pct_b": 0.836,
+      "price": 1655.89,
+      "pct_b": 1.508,
       "day_low": 1601.3,
-      "rebound_pct": 2.13,
+      "rebound_pct": 3.41,
       "trend_4h": "short",
       "trend_15m": "long",
       "trend_5m": "long",
       "signal": null,
-      "position": {
-        "direction": "short",
-        "entry": 1628.28,
-        "size": 0.14,
-        "sl": 1644.07,
-        "tp": 1595.23,
-        "upl": -0.097
-      },
+      "position": null,
       "count": 11,
       "wins": 7,
-      "losses": 3
+      "losses": 4
     },
     {
       "coin": "BTC",
-      "price": 58946.8,
-      "pct_b": 0.788,
+      "price": 59727.1,
+      "pct_b": 1.834,
       "day_low": 58188.7,
-      "rebound_pct": 1.3,
+      "rebound_pct": 2.64,
       "trend_4h": "short",
       "trend_15m": "long",
       "trend_5m": "long",
@@ -46,6 +39,16 @@
     }
   ],
   "closed": [
+    {
+      "coin": "ETH",
+      "direction": "short",
+      "entry": 1628.28,
+      "exit": 1644.5,
+      "reason": "stop_loss",
+      "netPnl": -0.25,
+      "openedAt": "2026-11-29T20:23:56.490174+08:00",
+      "closedAt": "2026-11-29T21:24:00.292401+08:00"
+    },
     {
       "coin": "BTC",
       "direction": "short",
@@ -135,16 +138,6 @@
       "netPnl": 0.3411,
       "openedAt": "2026-11-22T01:38:58.754321+08:00",
       "closedAt": "2026-11-22T13:38:56.414329+08:00"
-    },
-    {
-      "coin": "BTC",
-      "direction": "short",
-      "entry": 58677.2,
-      "exit": 59268.3,
-      "reason": "stop_loss",
-      "netPnl": -0.195,
-      "openedAt": "2026-11-21T05:24:08.139656+08:00",
-      "closedAt": "2026-11-21T05:44:04.797017+08:00"
     }
   ]
 }
