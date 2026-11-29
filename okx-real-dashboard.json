@@ -1,40 +1,33 @@
 {
-  "updatedAt": "2026-11-30T02:15:13.220634+08:00",
-  "equity": 14.6771,
-  "available": 7.6232,
-  "frozen": 7.0538,
-  "todayPnl": 0.0,
+  "updatedAt": "2026-11-30T02:20:11.975098+08:00",
+  "equity": 14.5577,
+  "available": 14.5577,
+  "frozen": 0.0,
+  "todayPnl": -0.236,
   "todayCount": 1,
   "dailyStop": -1.0,
   "coins": [
     {
       "coin": "ETH",
-      "price": 1660.39,
-      "pct_b": 0.677,
+      "price": 1666.44,
+      "pct_b": 1.065,
       "day_low": 1651.08,
-      "rebound_pct": 0.56,
+      "rebound_pct": 0.93,
       "trend_4h": "short",
       "trend_15m": "long",
       "trend_5m": "long",
       "signal": null,
-      "position": {
-        "direction": "short",
-        "entry": 1652.23,
-        "size": 0.13,
-        "sl": 1668.61,
-        "tp": 1619.05,
-        "upl": -0.1058
-      },
+      "position": null,
       "count": 12,
       "wins": 7,
-      "losses": 4
+      "losses": 5
     },
     {
       "coin": "BTC",
-      "price": 60183.2,
-      "pct_b": 0.929,
+      "price": 60393.6,
+      "pct_b": 1.237,
       "day_low": 59781.8,
-      "rebound_pct": 0.67,
+      "rebound_pct": 1.02,
       "trend_4h": null,
       "trend_15m": "long",
       "trend_5m": "long",
@@ -46,6 +39,16 @@
     }
   ],
   "closed": [
+    {
+      "coin": "ETH",
+      "direction": "short",
+      "entry": 1652.23,
+      "exit": 1668.72,
+      "reason": "stop_loss",
+      "netPnl": -0.236,
+      "openedAt": "2026-11-30T01:29:16.678002+08:00",
+      "closedAt": "2026-11-30T02:18:55.547785+08:00"
+    },
     {
       "coin": "ETH",
       "direction": "short",
@@ -135,16 +138,6 @@
       "netPnl": -0.1785,
       "openedAt": "2026-11-22T14:38:59.956896+08:00",
       "closedAt": "2026-11-22T16:19:04.885524+08:00"
-    },
-    {
-      "coin": "BTC",
-      "direction": "short",
-      "entry": 59956.9,
-      "exit": 58760.43333333334,
-      "reason": "take_profit",
-      "netPnl": 0.3411,
-      "openedAt": "2026-11-22T01:38:58.754321+08:00",
-      "closedAt": "2026-11-22T13:38:56.414329+08:00"
     }
   ]
 }
