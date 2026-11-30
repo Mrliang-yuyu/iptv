@@ -1,40 +1,33 @@
 {
-  "updatedAt": "2026-11-30T10:30:12.453531+08:00",
-  "equity": 14.3419,
-  "available": 7.4158,
-  "frozen": 6.9261,
-  "todayPnl": -0.236,
+  "updatedAt": "2026-11-30T10:35:12.190415+08:00",
+  "equity": 14.324,
+  "available": 14.324,
+  "frozen": 0.0,
+  "todayPnl": -0.4697,
   "todayCount": 2,
   "dailyStop": -1.0,
   "coins": [
     {
       "coin": "ETH",
-      "price": 1661.35,
-      "pct_b": 0.801,
+      "price": 1664.61,
+      "pct_b": 0.877,
       "day_low": 1618.06,
-      "rebound_pct": 2.68,
+      "rebound_pct": 2.88,
       "trend_4h": "short",
       "trend_15m": "long",
       "trend_5m": "long",
       "signal": null,
-      "position": {
-        "direction": "short",
-        "entry": 1645.67,
-        "size": 0.13,
-        "sl": 1661.97,
-        "tp": 1612.6,
-        "upl": -0.2058
-      },
+      "position": null,
       "count": 13,
       "wins": 7,
-      "losses": 5
+      "losses": 6
     },
     {
       "coin": "BTC",
-      "price": 60102.2,
-      "pct_b": 0.757,
+      "price": 60227.0,
+      "pct_b": 0.842,
       "day_low": 58727.0,
-      "rebound_pct": 2.34,
+      "rebound_pct": 2.55,
       "trend_4h": null,
       "trend_15m": "long",
       "trend_5m": "long",
@@ -46,6 +39,16 @@
     }
   ],
   "closed": [
+    {
+      "coin": "ETH",
+      "direction": "short",
+      "entry": 1645.67,
+      "exit": 1661.99,
+      "reason": "stop_loss",
+      "netPnl": -0.2337,
+      "openedAt": "2026-11-30T09:39:01.953716+08:00",
+      "closedAt": "2026-11-30T10:33:53.112811+08:00"
+    },
     {
       "coin": "ETH",
       "direction": "short",
@@ -135,16 +138,6 @@
       "netPnl": 0.3225,
       "openedAt": "2026-11-24T12:28:56.650493+08:00",
       "closedAt": "2026-11-25T00:38:53.270933+08:00"
-    },
-    {
-      "coin": "ETH",
-      "direction": "short",
-      "entry": 1663.69,
-      "exit": 1679.87,
-      "reason": "stop_loss",
-      "netPnl": -0.1785,
-      "openedAt": "2026-11-22T14:38:59.956896+08:00",
-      "closedAt": "2026-11-22T16:19:04.885524+08:00"
     }
   ]
 }
